@@ -6,31 +6,31 @@ const theme = createTheme({
   palette: {
     mode: 'light',
     primary: {
-      main: '#234c7c',
+      main: '#315f72',
     },
     text: {
       primary: '#172033',
       secondary: '#5f6b7a',
     },
     background: {
-      default: '#f4f6f8',
+      default: '#f3f5f4',
       paper: '#ffffff',
     },
     divider: '#dbe2ea',
   },
   shape: {
-    borderRadius: 8,
+    borderRadius: 10,
   },
   typography: {
     fontFamily:
       'Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif',
     h3: {
-      fontWeight: 850,
+      fontWeight: 900,
       letterSpacing: 0,
       lineHeight: 1.08,
     },
     h5: {
-      fontWeight: 820,
+      fontWeight: 850,
       letterSpacing: 0,
     },
     h6: {
@@ -46,7 +46,7 @@ const theme = createTheme({
     MuiCssBaseline: {
       styleOverrides: {
         body: {
-          backgroundColor: '#f4f6f8',
+          backgroundColor: '#f3f5f4',
         },
       },
     },
@@ -56,7 +56,7 @@ const theme = createTheme({
           backgroundColor: '#e6ebf1',
         },
         bar: {
-          backgroundColor: '#234c7c',
+          backgroundColor: '#315f72',
         },
       },
     },
